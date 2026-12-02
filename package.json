@@ -20,7 +20,7 @@
     "@google-cloud/firestore": "^8.7.1",
     "@google-cloud/functions-framework": "^5.0.5",
     "cors": "^2.8.5",
-    "express": "^4.22.3",
+    "express": "^5.0.0",
     "google-auth-library": "^10.9.1",
     "is-absolute-url": "^3.0.3",
     "jsonwebtoken": "^9.0.2",
