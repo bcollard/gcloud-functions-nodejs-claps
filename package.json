@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/bcollard/gcloud-functions-nodejs-claps#readme",
   "dependencies": {
-    "@google-cloud/firestore": "^8.7.1",
+    "@google-cloud/firestore": "^9.0.0",
     "@google-cloud/functions-framework": "^5.0.5",
     "cors": "^2.8.5",
     "express": "^5.0.0",
