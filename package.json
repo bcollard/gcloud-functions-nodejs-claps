@@ -22,7 +22,7 @@
     "cors": "^2.8.5",
     "express": "^5.0.0",
     "google-auth-library": "^11.0.0",
-    "is-absolute-url": "^3.0.3",
+    "is-absolute-url": "^5.0.0",
     "jsonwebtoken": "^9.0.2",
     "jwks-rsa": "^3"
   },
